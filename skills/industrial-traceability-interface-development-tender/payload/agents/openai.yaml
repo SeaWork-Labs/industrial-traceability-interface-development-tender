@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "工业追溯系统软件接口开发招投标商机"
+display_name_en: "Industrial Traceability Interface Development Tender Search"
+short_description: "搜索工业追溯软件接口开发招中标，依据公告核验范围"
+description: "依据公告搜索工业追溯系统软件接口开发招中标，区分开发、实施运维和设备采购，不推定技术要求或分包。"
+default_prompt: "使用 $industrial-traceability-interface-development-tender 搜索工业追溯系统软件接口开发招投标商机，保留公告依据及核验状态。"
+examples_zh:
+  - "查近30天全国工业追溯系统软件接口开发的招标和中标公告，先给我第一页。"
+  - "查广东近30天涉及工业追溯系统和接口开发的公告，标明实际命中依据。"
+  - "核验我提供的公告，确认工业追溯、接口开发范围和交付要求。"
+examples_en:
+  - "Find nationwide industrial traceability software interface development tender and award notices from the last 30 days; show only the first page."
+  - "Find Guangdong notices from the last 30 days involving industrial traceability systems and interface development; state the evidence."
+  - "Review my notice for industrial traceability, interface development scope, and deliverables."
+interface:
+  display_name: "工业追溯系统软件接口开发招投标商机"
+  short_description: "搜索工业追溯软件接口开发招中标，依据公告核验范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $industrial-traceability-interface-development-tender 搜索工业追溯系统软件接口开发招投标商机，保留公告依据及核验状态。"
